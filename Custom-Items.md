@@ -34,13 +34,6 @@ The **Revive Token** is a player-bound artifact dropped upon a player's eliminat
 - Text: `"Revive Token: <PlayerName>"` in bold gold.
 - Lore: `"Right-click a block to revive this player at that location"`.
 
-### Technical Metadata
-- **Identifier**: `minecraft:player_head`
-- **Custom Data / NBT**:
-  - `farlands_lifesteal:item = "revive_token"`
-  - `farlands_lifesteal:target_uuid = "<TargetUUID>"`
-  - `farlands_lifesteal:target_name = "<TargetName>"`
-
 ### Revival Ritual & Behavior
 1. Hold the Revive Token.
 2. **Right-click on any solid block**.
