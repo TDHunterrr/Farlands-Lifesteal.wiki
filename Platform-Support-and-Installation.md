@@ -12,7 +12,7 @@ Farlands Lifesteal is engineered with a **Jar-in-Jar (JiJ)** universal distribut
 | **Quilt** | Mod | 1.21+ (Loader 0.20.0+) | **None** | Native `quilt.mod.json` detection. |
 | **NeoForge** | Mod | 1.21+ (NeoForge 21.11+) | **None** | Native `@Mod` and event architecture. |
 | **Paper / Purpur** | Server Plugin | 1.21.x | **None** | High-performance Bukkit implementation. |
-| **Folia** | Server Plugin | 1.21.x | **None** | Thread-safe regional scheduling (`folia-supported: true`). |
+| **Folia** | Server Plugin | 1.21.x | **None** | Thread-safe regional scheduling. |
 
 ---
 
