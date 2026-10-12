@@ -12,11 +12,6 @@ The **Heart** is a physical, tradable commodity representing +1 maximum heart.
 - Renders as a custom 3D Hardcore Heart Skull.
 - Text: `"Heart"` in bold red with gold lore `"Right-click to gain +1 Heart"`.
 
-### Technical Metadata
-- **Identifier**: `minecraft:player_head`
-- **Custom Data / NBT**:
-  - `farlands_lifesteal:item = "heart"`
-
 ### Consumption & Behavior
 - **How to Consume**: Right-click in the air or against any block.
 - **Effect**:
