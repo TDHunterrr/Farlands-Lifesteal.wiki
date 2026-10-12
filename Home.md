@@ -10,7 +10,6 @@ In Farlands Lifesteal, your health pool is your currency and your lifeline:
 - **Fight for Hearts**: Slay opponents or die in battle to transfer hearts.
 - **Permanent Elimination**: Losing all hearts results in an automatic server ban.
 - **Bounty & Redemption**: Eliminated players drop bound **Revive Tokens** allowing teammates or bounty hunters to bring them back.
-- **Fair Play**: Built-in 10-second join invulnerability that cancels dynamically on player movement prevents spawn traps and spawn-killing.
 
 ---
 
